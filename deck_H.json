@@ -1,0 +1,152 @@
+[
+  {
+    "text": "You must help pay off one Crush's student loans.",
+    "type": "Financial",
+    "origin": "Authentic"
+  },
+  {
+    "text": "They crash your car and ask you to tell the insurance company you were driving.",
+    "type": "Legal/Ethical",
+    "origin": "Generated"
+  },
+  {
+    "text": "You run into their recent ex, who throws a drink in your face.",
+    "type": "Drama",
+    "origin": "Generated"
+  },
+  {
+    "text": "They get evicted and show up at your door with all their belongings in trash bags.",
+    "type": "Housing Crisis",
+    "origin": "Generated"
+  },
+  {
+    "text": "You have to bail them out of jail after a 'misunderstanding' at a bar.",
+    "type": "Crisis",
+    "origin": "Generated"
+  },
+  {
+    "text": "They ask you to loan them $2,000 for a 'surefire' cryptocurrency investment.",
+    "type": "Financial Risk",
+    "origin": "Generated"
+  },
+  {
+    "text": "You have to help them check their hair for lice.",
+    "type": "Gross/Intimate",
+    "origin": "Generated"
+  },
+  {
+    "text": "They get into a screaming match with a waiter and you have to mediate.",
+    "type": "Social Embarrassment",
+    "origin": "Generated"
+  },
+  {
+    "text": "You are forced to mediate an argument between them and their estranged mother.",
+    "type": "Family Baggage",
+    "origin": "Generated"
+  },
+  {
+    "text": "They ask you to lie to their boss about why they haven't been at work for three days.",
+    "type": "Deception",
+    "origin": "Generated"
+  },
+  {
+    "text": "You have to take their aggressive dog to the vet because it ate something toxic.",
+    "type": "Responsibility",
+    "origin": "Generated"
+  },
+  {
+    "text": "They ask you to help them retrieve belongings from an ex's house while the ex is at work.",
+    "type": "Sketchy",
+    "origin": "Generated"
+  },
+  {
+    "text": "You get a call from a debt collector looking for them while you are eating dinner.",
+    "type": "Harassment",
+    "origin": "Generated"
+  },
+  {
+    "text": "They ask you to help them conceal a large tattoo they regret before a job interview.",
+    "type": "Physical",
+    "origin": "Generated"
+  },
+  {
+    "text": "You have to clean up their apartment because they are 'too depressed to move'.",
+    "type": "Caretaking",
+    "origin": "Generated"
+  },
+  {
+    "text": "They ask you to pose as their spouse to help them rent an apartment.",
+    "type": "Fraud",
+    "origin": "Generated"
+  },
+  {
+    "text": "You are stuck in a time-share presentation they signed you both up for.",
+    "type": "Trap",
+    "origin": "Generated"
+  },
+  {
+    "text": "They act incredibly drunk at your best friend's wedding and you have to carry them out.",
+    "type": "Social Disaster",
+    "origin": "Generated"
+  },
+  {
+    "text": "They ask you to store 'some boxes' in your basement and tell you not to look inside.",
+    "type": "Suspicious",
+    "origin": "Generated"
+  },
+  {
+    "text": "You have to explain to the neighbors why the police were at your house looking for them.",
+    "type": "Shame",
+    "origin": "Generated"
+  },
+  {
+    "text": "They owe a soul-debt to a devil and ask you to pay it.",
+    "type": "Supernatural Debt",
+    "origin": "D&D (Revised)"
+  },
+  {
+    "text": "They ask you to hide them in your Bag of Holding while the city watch searches the room.",
+    "type": "Legal Crisis",
+    "origin": "D&D (Revised)"
+  },
+  {
+    "text": "You must apologize to the local Baron on their behalf after they insult his mustache.",
+    "type": "Social Humiliation",
+    "origin": "D&D (Revised)"
+  },
+  {
+    "text": "They ask you to break into their ex-partner's tower to retrieve a hoodie (the ex is a Lich).",
+    "type": "Deadly Errand",
+    "origin": "D&D (Revised)"
+  },
+  {
+    "text": "They ask to borrow your primary magical weapon as collateral for a high-stakes card game.",
+    "type": "Financial Risk",
+    "origin": "D&D (Revised)"
+  },
+  {
+    "text": "You must help them move a heavy cursed sarcophagus out of their apartment.",
+    "type": "Labor",
+    "origin": "D&D (Revised)"
+  },
+  {
+    "text": "They summon a minor demon by accident and beg you to banish it before the landlord notices.",
+    "type": "Cleanup",
+    "origin": "D&D (Revised)"
+  },
+  {
+    "text": "They ask you to pretend to be their prisoner so they can impress their evil parents.",
+    "type": "Roleplay/Deception",
+    "origin": "D&D (Revised)"
+  },
+  {
+    "text": "You must pay for their Resurrection spell after they recklessly charge into a dragon's maw.",
+    "type": "Financial Burden",
+    "origin": "D&D (Revised)"
+  },
+  {
+    "text": "They ask you to hold onto a stolen artifact 'just for a few days' until the heat dies down.",
+    "type": "Accomplice",
+    "origin": "D&D (Revised)"
+  }
+]

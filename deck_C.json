@@ -1,0 +1,227 @@
+[
+  {
+    "id": 1,
+    "text": "Voted 'Most Likely to Start a Cult' in high school.",
+    "type": "High School Superlative"
+  },
+  {
+    "id": 2,
+    "text": "Employee of the Month at a video rental store (in 2019).",
+    "type": "Professional Achievement"
+  },
+  {
+    "id": 3,
+    "text": "Winner of a local hot dog eating contest three years in a row.",
+    "type": "Competition"
+  },
+  {
+    "id": 4,
+    "text": "Has a 'Perfect Attendance' certificate from their court-mandated anger management class.",
+    "type": "Personal Growth"
+  },
+  {
+    "id": 5,
+    "text": "Once appeared in the background of a local car dealership commercial.",
+    "type": "Fame"
+  },
+  {
+    "id": 6,
+    "text": "Holds the county record for 'Longest Fingernails'.",
+    "type": "Physical Feat"
+  },
+  {
+    "id": 7,
+    "text": "Was an alternate for the 1996 regional bowling team.",
+    "type": "Sports"
+  },
+  {
+    "id": 8,
+    "text": "Won third place in a 'Look-Alike' contest for a celebrity no one remembers.",
+    "type": "Competition"
+  },
+  {
+    "id": 9,
+    "text": "Their letter to the editor was published in the town paper complaining about noise.",
+    "type": "Community Service"
+  },
+  {
+    "id": 10,
+    "text": "Successfully sued a fast-food chain for $500.",
+    "type": "Legal Victory"
+  },
+  {
+    "id": 11,
+    "text": "Can recite the entire script of 'Shrek' from memory.",
+    "type": "Talent"
+  },
+  {
+    "id": 12,
+    "text": "Owner of the largest lint collection in the tri-state area.",
+    "type": "Collection"
+  },
+  {
+    "id": 13,
+    "text": "Voted 'Best Hair' at their homeschooling co-op.",
+    "type": "High School Superlative"
+  },
+  {
+    "id": 14,
+    "text": "Verified moderator on a forum dedicated to reptile conspiracy theories.",
+    "type": "Online Status"
+  },
+  {
+    "id": 15,
+    "text": "Won a 'Lifetime Supply of Mayonnaise' in a raffle.",
+    "type": "Luck"
+  },
+  {
+    "id": 16,
+    "text": "Was the first person to write 'R.I.P.' on a celebrity's Facebook wall.",
+    "origin": "Known Example",
+    "vibe": "Chronically Online"
+  },
+  {
+    "id": 17,
+    "text": "Owns a certificate for 'Cleanest Teeth' from their dentist (dated last month).",
+    "origin": "Generated",
+    "vibe": "Hygiene Flex"
+  },
+  {
+    "id": 18,
+    "text": "Voted 'Most Likely to Marry Their Car' in their high school yearbook.",
+    "origin": "Generated",
+    "vibe": "Obsessive"
+  },
+  {
+    "id": 19,
+    "text": "Achieved the highest localized score on 'Snake' for the Nokia 3310.",
+    "origin": "Generated",
+    "vibe": "Retro Gamer"
+  },
+  {
+    "id": 20,
+    "text": "Honorable Mention in a 'Sexy Shrek' cosplay contest.",
+    "origin": "Generated",
+    "vibe": "Cursed"
+  },
+  {
+    "id": 21,
+    "text": "Has a Wikipedia page that they wrote themselves (it has been flagged for deletion).",
+    "origin": "Generated",
+    "vibe": "Ego"
+  },
+  {
+    "id": 22,
+    "text": "Won a radio contest for 'Most Pathetic Breakup Story.'",
+    "origin": "Generated",
+    "vibe": "Oversharing"
+  },
+  {
+    "id": 23,
+    "text": "Holds the state record for 'Most Ferrets Owned at One Time' (14).",
+    "origin": "Generated",
+    "vibe": "Animal Lover"
+  },
+  {
+    "id": 24,
+    "text": "Was an extra in a zombie movie but got cut for 'overacting'.",
+    "origin": "Generated",
+    "vibe": "Failed Fame"
+  },
+  {
+    "id": 25,
+    "text": "Successfully completed a 10,000 piece puzzle of a clear blue sky.",
+    "origin": "Generated",
+    "vibe": "Patience/Psychopath"
+  },
+  {
+    "id": 26,
+    "text": "Named 'Customer of the Month' at the local Taco Bell three times this year.",
+    "origin": "Generated",
+    "vibe": "Dietary Habits"
+  },
+  {
+    "id": 27,
+    "text": "Won a blue ribbon for 'Heaviest Pumpkin' but was disqualified for using lead weights.",
+    "origin": "Generated",
+    "vibe": "Cheater"
+  },
+  {
+    "id": 28,
+    "text": "Their fan fiction was once plagiarized by a minor published author.",
+    "origin": "Generated",
+    "vibe": "Literary"
+  },
+  {
+    "id": 29,
+    "text": "Has a framed letter from the HOA thanking them for measuring their neighbor's grass.",
+    "origin": "Generated",
+    "vibe": "Karen Energy"
+  },
+  {
+    "id": 30,
+    "text": "Winner of the 'Loudest Burp' competition at scout camp (1998).",
+    "origin": "Generated",
+    "vibe": "Gross"
+  },
+  {
+    "id": 31,
+    "text": "Is the 'Mayor' of the local sewage treatment plant on Foursquare.",
+    "origin": "Generated",
+    "vibe": "Tech/Sad"
+  },
+  {
+    "id": 32,
+    "text": "Received a key to the city, but it was to a very small city in Delaware.",
+    "origin": "Generated",
+    "vibe": "Small Town Hero"
+  },
+  {
+    "id": 33,
+    "text": "Once held a plank for 45 minutes to win a $10 bet.",
+    "origin": "Generated",
+    "vibe": "Physical/Petty"
+  },
+  {
+    "id": 34,
+    "text": "Can name every single Pokémon in reverse alphabetical order.",
+    "origin": "Generated",
+    "vibe": "Nerd"
+  },
+  {
+    "id": 35,
+    "text": "Was the 1,000,000th visitor to a website that gave them a free mousepad.",
+    "origin": "Generated",
+    "vibe": "Luck"
+  },
+  {
+    "id": 36,
+    "text": "Voted 'Most Likely to Survive a Zombie Apocalypse by Sacrificing Others'.",
+    "origin": "Generated",
+    "vibe": "Survivalist"
+  },
+  {
+    "id": 37,
+    "text": "Has a gold loyalty card for a store that went out of business 5 years ago.",
+    "origin": "Generated",
+    "vibe": "Hoarder"
+  },
+  {
+    "id": 38,
+    "text": "Won a participation trophy for a marathon they watched on TV.",
+    "origin": "Generated",
+    "vibe": "Stolen Valor"
+  },
+  {
+    "id": 39,
+    "text": "Featured in a viral video getting hit in the groin with a football.",
+    "origin": "Generated",
+    "vibe": "Internet Famous"
+  },
+  {
+    "id": 40,
+    "text": "Top 1% listener of 'Whale Sounds for Sleep' on Spotify.",
+    "origin": "Generated",
+    "vibe": "Chill/Weird"
+  }
+]

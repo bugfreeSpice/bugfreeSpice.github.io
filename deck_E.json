@@ -1,0 +1,227 @@
+[
+  {
+    "text": "Wants to move to a ginseng farm.",
+    "type": "Lifestyle",
+    "origin": "Authentic"
+  },
+  {
+    "text": "Wants to open their own microbrewery.",
+    "type": "Career",
+    "origin": "Authentic"
+  },
+  {
+    "text": "Plans to visit every Hard Rock Cafe in North America.",
+    "type": "Travel",
+    "origin": "Generated"
+  },
+  {
+    "text": "Dreams of being a contestan on a reality show about storage units.",
+    "type": "Fame",
+    "origin": "Generated"
+  },
+  {
+    "text": "Wants to legally change their middle name to 'Danger'.",
+    "type": "Personal",
+    "origin": "Generated"
+  },
+  {
+    "text": "Is saving up to buy a haunted doll from eBay.",
+    "type": "Collection",
+    "origin": "Generated"
+  },
+  {
+    "text": "Hopes to one day be verified on Twitter (X).",
+    "type": "Status",
+    "origin": "Generated"
+  },
+  {
+    "text": "Wants to retire at 40 and live in a van down by the river.",
+    "type": "Lifestyle",
+    "origin": "Generated"
+  },
+  {
+    "text": "Dreams of publishing a memoir titled 'It Is What It Is'.",
+    "type": "Creative",
+    "origin": "Generated"
+  },
+  {
+    "text": "Plans to get a full back tattoo of their own face.",
+    "type": "Body Art",
+    "origin": "Generated"
+  },
+  {
+    "text": "Wants to breed prize-winning alpacas.",
+    "type": "Hobby",
+    "origin": "Generated"
+  },
+  {
+    "text": "Aims to eat at every restaurant featured on 'Diners, Drive-Ins and Dives'.",
+    "type": "Dietary",
+    "origin": "Generated"
+  },
+  {
+    "text": "Wants to start a podcast about the history of concrete.",
+    "type": "Creative",
+    "origin": "Generated"
+  },
+  {
+    "text": "Hopes to be the person who discovers Bigfoot.",
+    "type": "Adventure",
+    "origin": "Generated"
+  },
+  {
+    "text": "Plans to build a tiny house in their parents' backyard.",
+    "type": "Housing",
+    "origin": "Generated"
+  },
+  {
+    "text": "Wants to learn to play the bagpipes professionally.",
+    "type": "Skill",
+    "origin": "Generated"
+  },
+  {
+    "text": "Dreams of owning a monkey (illegal in your state).",
+    "type": "Pet",
+    "origin": "Generated"
+  },
+  {
+    "text": "Is training to break the world record for 'Longest Handshake'.",
+    "type": "Record",
+    "origin": "Generated"
+  },
+  {
+    "text": "Wants to convert a school bus into a mobile doomsday bunker.",
+    "type": "Survival",
+    "origin": "Generated"
+  },
+  {
+    "text": "Plans to sue their high school gym teacher for emotional distress.",
+    "type": "Legal",
+    "origin": "Generated"
+  },
+  {
+    "text": "Wants to launch a cryptocurrency based on their cat.",
+    "type": "Finance",
+    "origin": "Generated"
+  },
+  {
+    "text": "Dreams of being an extra in a Hallmark Christmas movie.",
+    "type": "Fame",
+    "origin": "Generated"
+  },
+  {
+    "text": "Wants to live entirely off the grid but keep Netflix.",
+    "type": "Lifestyle",
+    "origin": "Generated"
+  },
+  {
+    "text": "Plans to write a screenplay that is just 'Star Wars' but with dogs.",
+    "type": "Creative",
+    "origin": "Generated"
+  },
+  {
+    "text": "Hopes to be abducted by aliens (again).",
+    "type": "Supernatural",
+    "origin": "Generated"
+  },
+  {
+    "text": "Wants to own a reptile zoo.",
+    "type": "Business",
+    "origin": "Generated"
+  },
+  {
+    "text": "Is saving money to cryogenically freeze their head.",
+    "type": "Health",
+    "origin": "Generated"
+  },
+  {
+    "text": "Wants to become a professional ghost hunter.",
+    "type": "Career",
+    "origin": "Generated"
+  },
+  {
+    "text": "Plans to recreate the Titanic sinking in their swimming pool.",
+    "type": "Project",
+    "origin": "Generated"
+  },
+  {
+    "text": "Dreams of inventing a new color.",
+    "type": "Impossible",
+    "origin": "Generated"
+  },
+  {
+    "text": "Wants to ascend to godhood by consuming the heart of a solar.",
+    "type": "Power",
+    "origin": "D&D"
+  },
+  {
+    "text": "Dreams of opening a tavern called 'The Beholder's Eye' inside a dead Beholder.",
+    "type": "Business",
+    "origin": "D&D"
+  },
+  {
+    "text": "Plans to seduce a dragon to steal its hoard legally.",
+    "type": "Romance/Crime",
+    "origin": "D&D"
+  },
+  {
+    "text": "Wants to turn their body into pure gold via alchemy.",
+    "type": "Transformation",
+    "origin": "D&D"
+  },
+  {
+    "text": "Hopes to find the deck of Many Things and draw just *one* card.",
+    "type": "Gambling",
+    "origin": "D&D"
+  },
+  {
+    "text": "Wants to awaken the Tarrasque just to see what happens.",
+    "type": "Chaos",
+    "origin": "D&D"
+  },
+  {
+    "text": "Is saving up to buy a plot of land in the Feywild.",
+    "type": "Real Estate",
+    "origin": "D&D"
+  },
+  {
+    "text": "Dreams of perfecting a spell that turns water into cheap ale.",
+    "type": "Magic",
+    "origin": "D&D"
+  },
+  {
+    "text": "Wants to be turned into a vampire, but only on weekends.",
+    "type": "Lifestyle",
+    "origin": "D&D"
+  },
+  {
+    "text": "Plans to unionize the local goblin workforce.",
+    "type": "Politics",
+    "origin": "D&D"
+  },
+  {
+    "text": "Wants to collect a bone from every sentient race.",
+    "type": "Collection",
+    "origin": "D&D"
+  },
+  {
+    "text": "Dreams of marrying a Mimic.",
+    "type": "Romance",
+    "origin": "D&D"
+  },
+  {
+    "text": "Hopes to prove that the King is actually three kobolds in a trench coat.",
+    "type": "Conspiracy",
+    "origin": "D&D"
+  },
+  {
+    "text": "Wants to learn Druidic just to insult trees.",
+    "type": "Spite",
+    "origin": "D&D"
+  },
+  {
+    "text": "Plans to build a dungeon that has no treasure, only traps.",
+    "type": "Design",
+    "origin": "D&D"
+  }
+]

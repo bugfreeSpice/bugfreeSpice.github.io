@@ -1,0 +1,227 @@
+[
+  {
+    "text": "Collects vintage dental equipment.",
+    "type": "Collection",
+    "origin": "Authentic Style"
+  },
+  {
+    "text": "Participates in Civil War reenactments (as a casualty).",
+    "type": "Hobby",
+    "origin": "Authentic Style"
+  },
+  {
+    "text": "Is heavily involved in the local LARP (Live Action Role Play) vampire community.",
+    "type": "Social",
+    "origin": "Generated"
+  },
+  {
+    "text": "Watches 6 hours of unboxing videos every day.",
+    "type": "Media",
+    "origin": "Generated"
+  },
+  {
+    "text": "Practices taxidermy on roadkill found in the neighborhood.",
+    "type": "Craft",
+    "origin": "Generated"
+  },
+  {
+    "text": "Moderates a Facebook group dedicated to identifying types of mold.",
+    "type": "Online",
+    "origin": "Generated"
+  },
+  {
+    "text": "Writes erotic fan fiction about kitchen appliances.",
+    "type": "Creative",
+    "origin": "Generated"
+  },
+  {
+    "text": "Goes dumpster diving behind high-end makeup stores.",
+    "type": "Lifestyle",
+    "origin": "Generated"
+  },
+  {
+    "text": "Only listens to music recorded before 1940.",
+    "type": "Music",
+    "origin": "Generated"
+  },
+  {
+    "text": "Tracks UFO sightings on a ham radio.",
+    "type": "Tech",
+    "origin": "Generated"
+  },
+  {
+    "text": "Competes in extreme ironing tournaments.",
+    "type": "Sport",
+    "origin": "Generated"
+  },
+  {
+    "text": "Is learning to speak Klingon fluently.",
+    "type": "Education",
+    "origin": "Generated"
+  },
+  {
+    "text": "Collects hair from every person they date.",
+    "type": "Collection",
+    "origin": "Generated"
+  },
+  {
+    "text": "Volunteers to taste-test pet food.",
+    "type": "Volunteer",
+    "origin": "Generated"
+  },
+  {
+    "text": "Spends weekends metal detecting at crowded beaches.",
+    "type": "Hobby",
+    "origin": "Generated"
+  },
+  {
+    "text": "Owns 14 ferrets and runs an Instagram account for them.",
+    "type": "Pets",
+    "origin": "Generated"
+  },
+  {
+    "text": "Memories maps of subway systems for cities they don't live in.",
+    "type": "Intellectual",
+    "origin": "Generated"
+  },
+  {
+    "text": "Brews kombucha in their bathtub.",
+    "type": "Culinary",
+    "origin": "Generated"
+  },
+  {
+    "text": "Hunts for ghosts in abandoned insane asylums.",
+    "type": "Adventure",
+    "origin": "Generated"
+  },
+  {
+    "text": "Knits sweaters for trees.",
+    "type": "Craft",
+    "origin": "Generated"
+  },
+  {
+    "text": "Attends open houses for homes they can't afford just to use the bathroom.",
+    "type": "Activity",
+    "origin": "Generated"
+  },
+  {
+    "text": "Rates public restrooms on a blog called 'The Royal Flush'.",
+    "type": "Media",
+    "origin": "Generated"
+  },
+  {
+    "text": "Collects porcelain dolls that 'look like they are watching you'.",
+    "type": "Collection",
+    "origin": "Generated"
+  },
+  {
+    "text": "Practices primal screaming in the woods every Sunday.",
+    "type": "Wellness",
+    "origin": "Generated"
+  },
+  {
+    "text": "Is writing a manifesto.",
+    "type": "Warning Sign",
+    "origin": "Generated"
+  },
+  {
+    "text": "Trains pigeons to steal loose change.",
+    "type": "Hobby",
+    "origin": "Generated"
+  },
+  {
+    "text": "Photographs sad-looking chairs on the curb.",
+    "type": "Art",
+    "origin": "Generated"
+  },
+  {
+    "text": "Reads palms at parties without being asked.",
+    "type": "Social",
+    "origin": "Generated"
+  },
+  {
+    "text": "Restores rusty cast iron skillets.",
+    "type": "Domestic",
+    "origin": "Generated"
+  },
+  {
+    "text": "Collects their own fingernail clippings in a jar.",
+    "type": "Deal Breaker?",
+    "origin": "Generated"
+  },
+  {
+    "text": "Collects the ears of goblins 'just in case'.",
+    "type": "Collection",
+    "origin": "D&D"
+  },
+  {
+    "text": "Spends weekends protesting necromancy at the local cemetery.",
+    "type": "Activism",
+    "origin": "D&D"
+  },
+  {
+    "text": "Writes terrible poetry about the beauty of slimes.",
+    "type": "Art",
+    "origin": "D&D"
+  },
+  {
+    "text": "Is trying to domesticate a Rust Monster.",
+    "type": "Pet",
+    "origin": "D&D"
+  },
+  {
+    "text": "Map-making, but only of sewers.",
+    "type": "Hobby",
+    "origin": "D&D"
+  },
+  {
+    "text": "Gambles on beetle fights in the tavern basement.",
+    "type": "Gaming",
+    "origin": "D&D"
+  },
+  {
+    "text": "Carves tiny wooden figurines of the party members (without asking).",
+    "type": "Craft",
+    "origin": "D&D"
+  },
+  {
+    "text": "Obsessively researches the genealogy of the royal family to prove they are illegitimate.",
+    "type": "History",
+    "origin": "D&D"
+  },
+  {
+    "text": "Practices knife throwing using family portraits as targets.",
+    "type": "Skill",
+    "origin": "D&D"
+  },
+  {
+    "text": "Brews potions that only change hair color.",
+    "type": "Alchemy",
+    "origin": "D&D"
+  },
+  {
+    "text": "Attends lectures by 'reformed' Mind Flayers.",
+    "type": "Intellectual",
+    "origin": "D&D"
+  },
+  {
+    "text": "Scrimshaw (carving bone) using their own lost teeth.",
+    "type": "Craft",
+    "origin": "D&D"
+  },
+  {
+    "text": "Reads romance novels involving Minotaurs.",
+    "type": "Literature",
+    "origin": "D&D"
+  },
+  {
+    "text": "Gardens, but only poisonous plants.",
+    "type": "Nature",
+    "origin": "D&D"
+  },
+  {
+    "text": "Organizes the neighborhood watch against 'Suspiciously Hooded Strangers'.",
+    "type": "Community",
+    "origin": "D&D"
+  }
+]

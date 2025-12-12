@@ -1,0 +1,350 @@
+[
+  {
+    "name": "Argeid",
+    "description": "A Firbolg Moon Druid and original member of the Astral Vanguard, known as 'The Survivor'. He utilized his Wild Shape abilities to scout and tank. He had a personal connection to the Feywild, received visions of encroaching corruption, and fought in the defense of Ormkirk."
+  },
+  {
+    "name": "Truut",
+    "description": "A Bard known as 'The Lyre' and original member of the Astral Vanguard. He kept the party's spirits high with his music and stories. During the battle of Ormkirk, he was visited by alternate versions of himself and left the party to aid the gods in another realm."
+  },
+  {
+    "name": "Agatha",
+    "description": "A Half-Elf Paladin of Tymora and original member of the Astral Vanguard. She discovered she was the lost princess of Artenia and wielded a sword of the Sovabjorn. She acted as the moral compass, reuniting with her brother Gabor and fighting the Voidwalkers."
+  },
+  {
+    "name": "Eldor",
+    "description": "A Warlock/Wizard and original member of the Astral Vanguard. He struggled with memory loss and had a pact with a fiery entity. He was part of the group that investigated the Crypt Library and Eagle Point Tower."
+  },
+  {
+    "name": "Enzio",
+    "description": "A human Divination Wizard who joined the party after his previous group, The Covenant, was killed. He used Portent and Arcane Eye for reconnaissance. He sought to uncover his past, learning his memories were wiped by the Magisterium."
+  },
+  {
+    "name": "Glare",
+    "description": "A Tabaxi Monk (Way of Mercy) and mercenary who joined in Ormkirk. He fought with martial arts and ki. He sacrificed himself in Yashgren Valley to hold off an Ancient Red Dragon, allowing the party to escape."
+  },
+  {
+    "name": "Matteus",
+    "description": "A human Cleric of Silvanus and former farmer. He joined to protect the land, eventually finding his sister Aerial captive in a lab. He wields a scythe, summons 'Silvanus Cider', and provides healing and spiritual guidance."
+  },
+  {
+    "name": "Lyra",
+    "description": "An Elven Rogue/Ranger trained by K'thir. She wields a teleporting bow gifted by Inamoya. She played a key role in infiltrating the Crowsingers, defending the Northern Garrison, and discovering her pivotal role in the war."
+  },
+  {
+    "name": "Kethrilak",
+    "description": "A Kobold Ranger/Paladin from the Underdark, riding a warhorse named Zhanma. He was cursed to lose his magic but regained it. He became a leader figure, wielding a spiritual weapon and channeling necrotic energy."
+  },
+  {
+    "name": "Osmar/Osryn",
+    "description": "A Hexblade Warlock/Paladin serving the Raven Queen. His soul merged with the elf Erindor; after dying multiple times, he resurrected as 'Osryn', a fusion of both. He summons a spectral hound and wields the 'Liar's Cane'."
+  },
+  {
+    "name": "Lord Ra",
+    "description": "The masked leader of the Voidwalkers. He seeks to unleash the Void. He displayed immense power in the Council Chamber, maintaining a barrier while charging a devastating orb and teleporting an army."
+  },
+  {
+    "name": "Ektlu",
+    "description": "A crime boss in Ramshorn and Zorai, revealed to be a Voidwalker. He kidnapped Farissa and fought the party in the library with a robotic arm cannon and lightning spells."
+  },
+  {
+    "name": "Lady Killan",
+    "description": "A sadistic Voidwalker who ran a laboratory experimenting on captives. She transformed into a spider-hybrid in combat, using eye rays to inflict status effects. She was defeated by the party in her lair."
+  },
+  {
+    "name": "Sobek",
+    "description": "A Voidwalker fighting alongside Lady Killan. He used powerful counterspells and area control magic to hinder the party during the final confrontation in the laboratory."
+  },
+  {
+    "name": "Zaheer Nidev",
+    "description": "A Talro Council member revealed as a traitor for the Voidwalkers. He transformed into a decaying draconic creature in the council chamber and attacked his fellow council members."
+  },
+  {
+    "name": "General Karson Viltek",
+    "description": "A high-ranking Sovabjorn General and staunch ally. He provided the airship 'Swan Song' and ship 'Calliope', led the defense of Magnadorm, and trusted the party with sensitive missions."
+  },
+  {
+    "name": "Jaina Osaadi",
+    "description": "The head of the Talro Council. She acts as the primary spokesperson, organized the Defenders Ceremony to honor the party, and assigned them the title of 'Dragonguard'."
+  },
+  {
+    "name": "K'thir",
+    "description": "An Elven Commander and Lyra's mentor. She lost an arm fighting Voidwalkers but continued to lead. She helped form the Elf-Sovabjorn alliance and reunited with her brother Erindor."
+  },
+  {
+    "name": "Erindor",
+    "description": "An Elf whose soul was trapped within Osmar. He was restored to his own body by the party. He is K'thir's brother and wields a sword wreathed in black and white fire."
+  },
+  {
+    "name": "Tymora",
+    "description": "The Goddess of Luck. She appeared to the party in visions, guided Agatha and Lyra, and gifted them items like a coin and a magical necklace to aid in their quest."
+  },
+  {
+    "name": "Silvanus",
+    "description": "The God of Nature and Matteus's patron. He appeared to Matteus in a vision as an old man, guiding him and providing the 'Silvanus Cider' ability."
+  },
+  {
+    "name": "Arwin",
+    "description": "The Captain of the Guard in Dawnvale. He requested the party's help to disarm bombs planted by the Crowsingers and manage the security of the town."
+  },
+  {
+    "name": "Javus",
+    "description": "A Bard who travelled with Enzio and the party to Ormkirk. He suffered from a parasitic infection which Agatha healed, and he fought alongside the party in Yashgren Valley."
+  },
+  {
+    "name": "Dutigan Roland",
+    "description": "The 'Hand of the King' of the Dwarves. A fierce warrior who accompanied the party to the Dwarven Kingdom, fought in the council chamber, and gave the party a suite."
+  },
+  {
+    "name": "Lathlaeril Helewarin",
+    "description": "The High Priestess of Tymora in Ramshorn. She helped the party access the underground chamber in the church and defended the church during an attack."
+  },
+  {
+    "name": "Nibis Copperdrop",
+    "description": "A Gnome Cleric of Garl Glittergold. He aided the party by conjuring a 'Magnificent Mansion' and used diamonds to resurrect fallen party members after a battle."
+  },
+  {
+    "name": "Prizyre Longheart",
+    "description": "The head librarian of the Crypt Library. She betrayed the party to Ektlu, revealing she worked for him. She used illusion magic like Hypnotic Pattern in combat."
+  },
+  {
+    "name": "Gabor",
+    "description": "Agatha's brother and a skilled warrior. He was found fighting in the city, helped infiltrate Lady Killan's lab, and was briefly polymorphed into a bunny."
+  },
+  {
+    "name": "Zia",
+    "description": "A Gnoll mother who hunted the party for killing her sons. She used magic and traps to ambush them in the Illnak ruins."
+  },
+  {
+    "name": "Carnek",
+    "description": "A Gnoll brute and Zia's son. He fought the party multiple times, eventually being enhanced with mechanical parts before being defeated."
+  },
+  {
+    "name": "Sister Garaele",
+    "description": "A priestess of Tymora and Agatha's mother figure. She met the party in Ramshorn and gave them a ring and money from Phandalin."
+  },
+  {
+    "name": "Tormund",
+    "description": "The owner of the Travelling Tavern. He used a magical crystal to teleport his tavern and the party between cities."
+  },
+  {
+    "name": "Brom",
+    "description": "A Loxodon Barbarian captured by Voidwalkers. He was rescued by the party from a slave ship and later fought in the final battle."
+  },
+  {
+    "name": "Zyleth",
+    "description": "The leader of the Cleavers Guild in Ramshorn. She provided the party with information about Zorai and missions."
+  },
+  {
+    "name": "Vionma",
+    "description": "The leader of the Dreamscape Circus. He tasked the party with finding his missing niece, Farissa, and confronted Ektlu."
+  },
+  {
+    "name": "Fardo",
+    "description": "A clown in the Dreamscape Circus. He died during a performance due to a tampered potion, which launched an investigation."
+  },
+  {
+    "name": "Farissa",
+    "description": "A Tiefling from the circus kidnapped by Ektlu. The party searched for her in Ramshorn."
+  },
+  {
+    "name": "Azrael Proudfoot",
+    "description": "A Harengon princess from the Feywild. She was captured by the Mowto in front of the party at a tavern."
+  },
+  {
+    "name": "Callan",
+    "description": "A Mowto leader who captured Azrael Proudfoot, ignoring the party's attempts to intervene."
+  },
+  {
+    "name": "Jade",
+    "description": "A Wizard from the Magisterium and Enzio's friend. She specialized in healing and helped treat the rescued elf girl."
+  },
+  {
+    "name": "Ezmir",
+    "description": "A Wizard from the Magisterium and Enzio's friend. She fought in the defense of Ormkirk."
+  },
+  {
+    "name": "Basan",
+    "description": "A Loxodon cleric of Eldath in Dawnvale. He provided the party with information about the town's history and supplies."
+  },
+  {
+    "name": "Noland Circus",
+    "description": "A Professor from the Magisterium. He is an expert in teleportation and helped guide the party to the Dwarven Kingdom."
+  },
+  {
+    "name": "Amtharn Tiberio",
+    "description": "A Dwarf Professor of Abjuration. He aided the party in the defense of the Northern Garrison and used fly spells in combat."
+  },
+  {
+    "name": "Cyrillus",
+    "description": "A Professor who helped guide the party to the Dwarven Kingdom and identified magical items for them."
+  },
+  {
+    "name": "Kelren Nedriphith",
+    "description": "The Headmistress of the Ovladarnie Magisterium. She fought alongside the party in the ice caves and was revealed to be a secret elf."
+  },
+  {
+    "name": "Seraphine Sovabjorn (Lirian)",
+    "description": "The rightful Queen of Artenia, hiding as 'Lirian'. She revealed her identity to the party and sought their help to reclaim her throne."
+  },
+  {
+    "name": "Commander Quill",
+    "description": "A commander in the Sovabjorn army. He worked closely with General Viltek to organize defenses and logistics."
+  },
+  {
+    "name": "Hognuk",
+    "description": "The boss of the Cleavers Guild in Belandor. He provided information about local dangers and guild operations."
+  },
+  {
+    "name": "Ouroboros",
+    "description": "A guardian snake in the Tomb of the Ancients. It spoke to the party and opened the way to the inner sanctum."
+  },
+  {
+    "name": "Yoshi",
+    "description": "Osryn's spectral hound companion. It fought alongside him until it mysteriously disappeared/was sacrificed."
+  },
+  {
+    "name": "Ivory",
+    "description": "A Tabaxi scout for the Ormguard. She went missing and was later found dead in a Shadowhand camp."
+  },
+  {
+    "name": "Dynamic Rain",
+    "description": "The head botanist at the Magisterium. She cared for the plants in the Conservatorium and gave potions to the party."
+  },
+  {
+    "name": "Caler Tesseran",
+    "description": "A Gnome council member. He assisted Nibis with constructing the magical mansion for the party."
+  },
+  {
+    "name": "Madame Meronica",
+    "description": "A seamstress in the Dwarven Kingdom. She created custom magical suits and armor for the party."
+  },
+  {
+    "name": "Babble",
+    "description": "A Doppelganger assistant to Madame Meronica. He helped take measurements for the party's outfits."
+  },
+  {
+    "name": "Gunqwen",
+    "description": "An elderly Tortle member of the Talro Council. She chatted with Matteus about nature and gave him a metal straw."
+  },
+  {
+    "name": "Serak",
+    "description": "An Aarakocra member of the Talro Council. He was militant and advocated for immediate war marching."
+  },
+  {
+    "name": "Yuthus Goralin",
+    "description": "A Dragonborn member of the Talro Council. He was diplomatic and sought peaceful solutions."
+  },
+  {
+    "name": "Anarkar",
+    "description": "The captain of the 'Swan Song'. She transported the party to their mission locations."
+  },
+  {
+    "name": "Trendor",
+    "description": "The owner of the Tinkered Tiara shop. He argued with his wife but sold items to the party."
+  },
+  {
+    "name": "Cathy",
+    "description": "Trendor's wife and co-owner of the Tinkered Tiara. She gave the party a delivery mission to Magmadorn."
+  },
+  {
+    "name": "Zypth Wildwood",
+    "description": "A Satyr owner of the Botanica shop. She gave the party a delivery mission."
+  },
+  {
+    "name": "Salem Song",
+    "description": "A Firbolg owner of the Botanica shop. She worked with Zypth and interacted with the party."
+  },
+  {
+    "name": "Durger Suba",
+    "description": "A Gnome stablehand at Half Moon Stables. He rented horses to the party."
+  },
+  {
+    "name": "Rih-kik Dhomei",
+    "description": "A Goblin shopkeeper of The Rising Nimbus. He complained about lack of customers due to prejudice."
+  },
+  {
+    "name": "Zicus Soc",
+    "description": "The owner of Daggerheart magic shop. He sold magic items to the party."
+  },
+  {
+    "name": "Golderdun",
+    "description": "A Lizardfolk bartender at Hognose Tavern. He directed the party to the Blood Cleavers Guild."
+  },
+  {
+    "name": "Mr. Goldhand",
+    "description": "A mysterious figure in a black suit. He gave the party a heist mission at the Blood Cleavers."
+  },
+  {
+    "name": "Lahan Kolenspire",
+    "description": "An Aasimar owner of Cleaver's Moon Hotel. She has mechanical golden arms and hosted the party."
+  },
+  {
+    "name": "Xy",
+    "description": "A Firbolg apothecary owner. He sold poisons and ingredients to the party."
+  },
+  {
+    "name": "Gilmirie",
+    "description": "A Half-elf potion seller at Brilliance Sphinx. She sold healing and speed potions to the party."
+  },
+  {
+    "name": "Selil",
+    "description": "A Firbolg owner of Totem Gold. He had a rivalry with Lore Sungazer and offered a discount for stealing."
+  },
+  {
+    "name": "Lore Sungazer",
+    "description": "An Aasimar owner of The Elementle. She sold elemental-themed magic items."
+  },
+  {
+    "name": "Cicilan Hammerbane",
+    "description": "The owner of Hammerbane Industries. He was unhelpful and revealed his factory made weapons for the enemy."
+  },
+  {
+    "name": "Orval Mimadi",
+    "description": "A corrupt Lord in Magmadorn. His house was raided by the party, revealing he worked with the Voidwalkers."
+  },
+  {
+    "name": "Captain Riven",
+    "description": "An Aasimar captain. He escorted the party to the council chamber in Aerilon."
+  },
+  {
+    "name": "Faexina Aldershard",
+    "description": "An Elven Elder. She helped perform the ritual to teleport the party to the scilia plate."
+  },
+  {
+    "name": "Atheson Fallenger",
+    "description": "An Elven Elder. He helped perform the ritual to teleport the party alongside Faexina."
+  },
+  {
+    "name": "King Ingotarm",
+    "description": "The King of the Dwarves. He welcomed the party, gave them gifts, and supported the alliance."
+  },
+  {
+    "name": "Relenrei Kozendra",
+    "description": "The Phoenix Commander of the Elves. She represented the elves in the alliance and fought in the final battle."
+  },
+  {
+    "name": "Krilldor Alanar",
+    "description": "A Dragonborn forge master. He upgraded the party's gear and provided grenades for the mission."
+  },
+  {
+    "name": "Crampgorn Sterngrace",
+    "description": "A Dwarf prisoner rescued from the slave ship. He was eager to reunite with his axe 'Rosie'."
+  },
+  {
+    "name": "Wrath",
+    "description": "An Orc prisoner rescued from the slave ship. She thanked Viltek for her freedom."
+  },
+  {
+    "name": "Talme Stadz",
+    "description": "A detective prisoner rescued from the ship. She provided information about the Magmadorn underground."
+  },
+  {
+    "name": "Korfak Metalguard",
+    "description": "A Dwarf cleric. He investigated the black ichor and attended to the party in the hospital."
+  },
+  {
+    "name": "Karfoot Metalguard",
+    "description": "A Dwarf cleric. He performed the soul tether ritual to help the party enter the underworld."
+  }
+]

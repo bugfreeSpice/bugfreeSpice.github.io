@@ -1,0 +1,127 @@
+[
+  {
+    "text": "You must go through couples counseling with one crush.",
+    "type": "Work",
+    "origin": "Authentic"
+  },
+  {
+    "text": "You must defend one crush in a murder trial.",
+    "type": "Crisis",
+    "origin": "Authentic"
+  },
+  {
+    "text": "You must donate one of your kidneys to them.",
+    "type": "Sacrifice",
+    "origin": "Generated"
+  },
+  {
+    "text": "You must quit your job to help them run their struggling alpaca farm.",
+    "type": "Career Change",
+    "origin": "Generated"
+  },
+  {
+    "text": "You must allow their mother to move into your bedroom with you.",
+    "type": "Family",
+    "origin": "Generated"
+  },
+  {
+    "text": "You must flee the country with them and live under assumed identities.",
+    "type": "Fugitive",
+    "origin": "Generated"
+  },
+  {
+    "text": "You must adopt and raise their brother's six unruly children.",
+    "type": "Parenting",
+    "origin": "Generated"
+  },
+  {
+    "text": "You must convert to their extremely restrictive religion.",
+    "type": "Lifestyle",
+    "origin": "Generated"
+  },
+  {
+    "text": "You must spend your retirement savings to settle their gambling debts.",
+    "type": "Financial",
+    "origin": "Generated"
+  },
+  {
+    "text": "You must commit to a vow of silence for one year to support their spiritual journey.",
+    "type": "Support",
+    "origin": "Generated"
+  },
+  {
+    "text": "You must help them bury a body (no questions asked).",
+    "type": "Crime",
+    "origin": "Generated"
+  },
+  {
+    "text": "You must name your firstborn child 'Goku'.",
+    "type": "Legacy",
+    "origin": "Generated"
+  },
+  {
+    "text": "You must wipe their bottom for six months while they recover from surgery.",
+    "type": "Caretaking",
+    "origin": "Generated"
+  },
+  {
+    "text": "You must agree to be buried in their family crypt, separated from your own family.",
+    "type": "End of Life",
+    "origin": "Generated"
+  },
+  {
+    "text": "You must serve a 6-month prison sentence on their behalf.",
+    "type": "Sacrifice",
+    "origin": "Generated"
+  },
+  {
+    "text": "You must sacrifice your ability to cast magic to save their life.",
+    "type": "Sacrifice",
+    "origin": "D&D"
+  },
+  {
+    "text": "You must agree to become a Lich with them so you can be undead together forever.",
+    "type": "Eternal Bond",
+    "origin": "D&D"
+  },
+  {
+    "text": "You must retire from adventuring to run a boring turnip farm with them.",
+    "type": "Lifestyle Change",
+    "origin": "D&D"
+  },
+  {
+    "text": "You must serve as their Warlock Patron, granting them powers from your own soul.",
+    "type": "Power Dynamics",
+    "origin": "D&D"
+  },
+  {
+    "text": "You must defend them in a trial before the Gods for their past crimes.",
+    "type": "High Stakes",
+    "origin": "D&D"
+  },
+  {
+    "text": "You must spend your entire share of the party loot to buy their freedom from a devil.",
+    "type": "Financial",
+    "origin": "D&D"
+  },
+  {
+    "text": "You must betray your current party to join their villainous organization.",
+    "type": "Betrayal",
+    "origin": "D&D"
+  },
+  {
+    "text": "You must carry their petrified body on your back until you find a cure (could take years).",
+    "type": "Burden",
+    "origin": "D&D"
+  },
+  {
+    "text": "You must agree to be Polymorphed into a badger to live in their forest den.",
+    "type": "Transformation",
+    "origin": "D&D"
+  },
+  {
+    "text": "You must fight their evil twin in single combat to prove you are worthy of their hand.",
+    "type": "Combat",
+    "origin": "D&D"
+  }
+]

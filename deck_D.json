@@ -1,0 +1,147 @@
+[
+  {
+    "text": "They invite you to do a couples massage.",
+    "type": "Intimate",
+    "origin": "Authentic"
+  },
+  {
+    "text": "They invite you to go to a flea market on a Saturday morning.",
+    "type": "Casual",
+    "origin": "Authentic"
+  },
+  {
+    "text": "They invite you on a one night trip to a King Tut-themed fantasy suite.",
+    "type": "Bizarre",
+    "origin": "Authentic"
+  },
+  {
+    "text": "You must attend one Crush's open mic comedy night.",
+    "type": "Performance",
+    "origin": "Authentic"
+  },
+  {
+    "text": "They invite you to a beginner's salsa dancing class.",
+    "type": "Activity",
+    "origin": "Generated"
+  },
+  {
+    "text": "They ask you to join them for a midnight polar bear plunge.",
+    "type": "Adventure",
+    "origin": "Generated"
+  },
+  {
+    "text": "They invite you to help them hunt for ghosts in an abandoned hospital.",
+    "type": "Spooky",
+    "origin": "Generated"
+  },
+  {
+    "text": "You go on a road trip to see the 'World's Largest Ball of Twine'.",
+    "type": "Kitsch",
+    "origin": "Generated"
+  },
+  {
+    "text": "They take you to an Escape Room just for the two of you.",
+    "type": "Puzzle",
+    "origin": "Generated"
+  },
+  {
+    "text": "They invite you to a nudist beach 'just to try it'.",
+    "type": "Risque",
+    "origin": "Generated"
+  },
+  {
+    "text": "They ask you to be their partner in a competitive scavenger hunt.",
+    "type": "Competition",
+    "origin": "Generated"
+  },
+  {
+    "text": "You spend the day navigating a massive corn maze together.",
+    "type": "Seasonal",
+    "origin": "Generated"
+  },
+  {
+    "text": "They invite you to a slam poetry reading where they are performing.",
+    "type": "Cringe/Art",
+    "origin": "Generated"
+  },
+  {
+    "text": "They take you to a medieval dinner tournament (costumes required).",
+    "type": "Theme",
+    "origin": "Generated"
+  },
+  {
+    "text": "They invite you to go dumpster diving for 'treasures'.",
+    "type": "Lifestyle",
+    "origin": "Generated"
+  },
+  {
+    "text": "You go to a music festival and share a tent for three days.",
+    "type": "Intense",
+    "origin": "Generated"
+  },
+  {
+    "text": "They ask you to help them paint a mural on a public wall (legality questionable).",
+    "type": "Rebellious",
+    "origin": "Generated"
+  },
+  {
+    "text": "They invite you to a taxidermy workshop.",
+    "type": "Macabre",
+    "origin": "Generated"
+  },
+  {
+    "text": "They ask you to accompany them to a protest.",
+    "type": "Political",
+    "origin": "Generated"
+  },
+  {
+    "text": "They invite you to ride a Griffon to a picnic on a floating island.",
+    "type": "Romance",
+    "origin": "D&D"
+  },
+  {
+    "text": "They ask you to help them rob a grave (for a good cause).",
+    "type": "Sketchy",
+    "origin": "D&D"
+  },
+  {
+    "text": "You go to a masquerade ball hosted by a vampire lord.",
+    "type": "Social",
+    "origin": "D&D"
+  },
+  {
+    "text": "They invite you to watch a gladiator match in the fighting pits.",
+    "type": "Entertainment",
+    "origin": "D&D"
+  },
+  {
+    "text": "They ask you to help them break a curse on their family sword.",
+    "type": "Quest",
+    "origin": "D&D"
+  },
+  {
+    "text": "You go on a 'dungeon crawl' date (just the first level).",
+    "type": "Activity",
+    "origin": "D&D"
+  },
+  {
+    "text": "They take you to a Goblin Night Market to try strange foods.",
+    "type": "Exotic",
+    "origin": "D&D"
+  },
+  {
+    "text": "They invite you to a ritual to summon a minor water elemental.",
+    "type": "Magical",
+    "origin": "D&D"
+  },
+  {
+    "text": "You sneak into the wizard's academy library after hours.",
+    "type": "Mischief",
+    "origin": "D&D"
+  },
+  {
+    "text": "They ask you to be their sparring partner for combat training.",
+    "type": "Physical",
+    "origin": "D&D"
+  }
+]

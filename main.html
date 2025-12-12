@@ -1,0 +1,771 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bug Free Spice: Synced & Fixed</title>
+    <style>
+        /* THEME VARIABLES */
+        :root {
+            /* Light Theme (Default) */
+            --bg-color: #f0f2f5;
+            --panel-bg: #ffffff;
+            --text-main: #2d3436;
+            --text-sub: #636e72;
+            
+            --primary: #ff6b6b;
+            --primary-hover: #ee5253;
+            --secondary: #48dbfb;
+            
+            --card-bg: #ffffff;
+            --card-border: #b2bec3;
+            --slot-bg: #dfe6e9;
+            --slot-border: #b2bec3;
+            
+            --input-bg: #ffffff;
+            --input-border: #ccc;
+            
+            --correct: #00b894;
+            --wrong: #ff7675;
+            
+            --deck-a-bg: #fff0f0;
+            --deck-a-text: #d63031;
+            --deck-a-border: #ffcccc;
+            
+            --overlay-bg: rgba(255, 255, 255, 0.96);
+            --overlay-text: #333;
+            
+            --sub-panel-bg: #f8f9fa;
+            --sub-panel-border: #e9ecef;
+            
+            --type-tag-bg: #f0fbfc;
+            --type-tag-border: #c7ecee;
+            --type-tag-text: #22a6b3;
+        }
+
+        /* Dark Theme Overrides */
+        body.dark-mode {
+            --bg-color: #121212;
+            --panel-bg: #1e1e1e;
+            --text-main: #e0e0e0;
+            --text-sub: #a0a0a0;
+            
+            --primary: #ff6b6b;
+            
+            --card-bg: #2d2d2d;
+            --card-border: #444;
+            --slot-bg: #252525;
+            --slot-border: #444;
+            
+            --input-bg: #333;
+            --input-border: #555;
+            
+            --deck-a-bg: #4a1c1c;
+            --deck-a-text: #ffadad;
+            --deck-a-border: #6d2525;
+            
+            --overlay-bg: rgba(30, 30, 30, 0.96);
+            --overlay-text: #eee;
+            
+            --sub-panel-bg: #2a2a2a;
+            --sub-panel-border: #333;
+            
+            --type-tag-bg: #1c3b3f;
+            --type-tag-border: #2f5d63;
+            --type-tag-text: #81ecec;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            height: 100vh;
+            box-sizing: border-box;
+            display: flex;
+            flex-direction: column;
+            transition: background-color 0.3s, color 0.3s;
+        }
+
+        /* HEADER */
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 20px;
+            padding-bottom: 15px;
+            border-bottom: 2px solid var(--slot-border);
+            gap: 15px;
+        }
+
+        .header-left h1 { margin: 0; font-size: 1.8rem; }
+        .header-left span { color: var(--text-sub); font-size: 0.9rem; }
+
+        .header-right {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        /* Theme Toggle Button */
+        .theme-toggle {
+            background: none;
+            border: 2px solid var(--text-sub);
+            color: var(--text-main);
+            width: 36px;
+            height: 36px;
+            border-radius: 50%;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.2rem;
+            transition: 0.2s;
+        }
+        .theme-toggle:hover {
+            background: var(--slot-bg);
+            transform: scale(1.1);
+        }
+
+        .setup-area {
+            display: flex;
+            gap: 15px;
+            align-items: center;
+            background: var(--sub-panel-bg);
+            padding: 10px 15px;
+            border-radius: 8px;
+            border: 1px solid var(--sub-panel-border);
+        }
+
+        .input-group { display: flex; flex-direction: column; }
+        .input-group label { font-size: 0.75rem; color: var(--text-sub); margin-bottom: 2px; font-weight: bold;}
+
+        select.setup-input, input.setup-input {
+            padding: 6px 10px;
+            border-radius: 5px;
+            border: 1px solid var(--input-border);
+            background-color: var(--input-bg);
+            color: var(--text-main);
+            font-size: 1rem;
+        }
+
+        button.action-btn {
+            background-color: var(--primary);
+            color: white;
+            border: none;
+            padding: 10px 30px;
+            font-size: 1.1rem;
+            border-radius: 50px;
+            cursor: pointer;
+            transition: 0.2s;
+            box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+            font-weight: bold;
+        }
+        button.action-btn:hover { background-color: var(--primary-hover); transform: translateY(-1px); }
+        button.action-btn:disabled { background-color: #ccc; cursor: not-allowed; transform: none; }
+
+        /* LAYOUT */
+        .main-container {
+            display: flex;
+            gap: 20px;
+            flex: 1;
+            overflow: hidden; 
+        }
+
+        .board-panel {
+            flex: 3;
+            display: flex;
+            justify-content: center;
+            overflow-y: auto;
+            padding-right: 5px;
+        }
+
+        .score-panel {
+            flex: 2;
+            background: var(--panel-bg);
+            border-radius: 12px;
+            padding: 20px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            overflow-y: auto;
+            display: flex;
+            flex-direction: column;
+            min-width: 320px;
+            border: 1px solid var(--sub-panel-border);
+        }
+
+        /* GRID */
+        .game-board {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            grid-template-rows: repeat(6, 140px);
+            gap: 10px;
+            width: 100%;
+            max-width: 800px;
+        }
+
+        .card-slot {
+            background-color: var(--slot-bg);
+            border: 2px dashed var(--slot-border);
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+        }
+
+        .card {
+            width: 100%;
+            height: 100%;
+            background-color: var(--card-bg);
+            border: 1px solid var(--card-border);
+            border-radius: 6px;
+            display: flex;
+            flex-direction: column;
+            padding: 8px;
+            box-sizing: border-box;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            animation: popIn 0.4s ease-out;
+            position: absolute;
+            top: 0; left: 0;
+            z-index: 2;
+            overflow: hidden;
+        }
+        @keyframes popIn { 0% { transform: scale(0.5); opacity: 0; } 100% { transform: scale(1); opacity: 1; } }
+
+        .deck-label { 
+            font-size: 0.65rem; 
+            color: var(--text-sub); 
+            text-transform: uppercase; 
+            margin-bottom: 4px; 
+            letter-spacing: 1px;
+        }
+        
+        .card-type {
+            font-size: 0.7rem;
+            color: var(--type-tag-text);
+            background: var(--type-tag-bg);
+            border: 1px solid var(--type-tag-border);
+            padding: 2px 6px;
+            border-radius: 4px;
+            margin-bottom: 5px;
+            font-weight: bold;
+        }
+
+        .card-text { 
+            font-size: 0.95rem; 
+            color: var(--text-main); 
+            line-height: 1.3;
+            font-weight: 500;
+        }
+
+        /* Special Styling for Deck A Cards */
+        .card.deck-a-card {
+            background: var(--deck-a-bg);
+            border-color: var(--deck-a-border);
+        }
+        .card.deck-a-card .card-text {
+            font-size: 1.1rem;
+            font-weight: bold;
+            color: var(--deck-a-text);
+        }
+        
+        .info-btn {
+            position: absolute;
+            top: 5px;
+            right: 5px;
+            width: 20px;
+            height: 20px;
+            background: var(--text-sub);
+            color: var(--panel-bg);
+            border-radius: 50%;
+            font-size: 0.8rem;
+            font-weight: bold;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            z-index: 5;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+        }
+        .info-btn:hover { opacity: 0.8; }
+
+        .desc-overlay {
+            position: absolute;
+            top: 0; left: 0; width: 100%; height: 100%;
+            background: var(--overlay-bg);
+            padding: 10px;
+            box-sizing: border-box;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            font-size: 0.85rem;
+            color: var(--overlay-text);
+            z-index: 4;
+            opacity: 0;
+            pointer-events: none;
+            transition: opacity 0.2s;
+        }
+        .desc-overlay.active { opacity: 1; pointer-events: auto; }
+
+        /* SCORECARD */
+        .score-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 15px; }
+        .total-score { font-size: 1.5rem; font-weight: bold; color: var(--primary); }
+
+        .round-card {
+            background: var(--sub-panel-bg);
+            border: 1px solid var(--sub-panel-border);
+            border-radius: 8px;
+            padding: 15px;
+            margin-bottom: 15px;
+            animation: slideUp 0.3s ease-out;
+        }
+        @keyframes slideUp { from { transform: translateY(20px); opacity: 0; } to { transform: translateY(0); opacity: 1; } }
+
+        .round-title { font-weight: bold; margin-bottom: 10px; color: var(--text-sub); border-bottom: 1px solid var(--sub-panel-border); padding-bottom: 5px; }
+        
+        .btn-group { display: flex; gap: 5px; margin-bottom: 10px; }
+        .choice-btn {
+            flex: 1;
+            padding: 8px;
+            border: 1px solid var(--input-border);
+            background: var(--input-bg);
+            color: var(--text-main);
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 0.8rem;
+            overflow: hidden;
+            white-space: nowrap;
+            text-overflow: ellipsis;
+        }
+        .choice-btn:hover { filter: brightness(0.95); }
+        .choice-btn.selected {
+            background-color: var(--secondary);
+            color: #000;
+            border-color: #00cec9;
+            font-weight: bold;
+        }
+
+        .opponent-row { display: flex; align-items: center; gap: 10px; margin-top: 8px; padding-top: 8px; border-top: 1px dashed var(--slot-border); }
+        .opp-name { width: 50px; font-size: 0.85rem; font-weight: bold; }
+        
+        .result-toggle {
+            cursor: pointer;
+            width: 30px; height: 30px;
+            display: flex; align-items: center; justify-content: center;
+            border-radius: 4px;
+            border: 1px solid var(--input-border);
+            background: var(--input-bg);
+            color: var(--text-main);
+            user-select: none;
+        }
+        .result-toggle.correct { background: var(--correct); color: white; border-color: var(--correct); }
+        .result-toggle.wrong { background: var(--wrong); color: white; border-color: var(--wrong); }
+
+        .hidden { display: none; }
+        .error-msg { color: var(--wrong); font-weight: bold; font-size: 0.9rem; margin-top: 10px; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="header-left">
+            <h1>Spice</h1>
+            <span id="game-status">Load Decks & Sync</span>
+        </div>
+        
+        <div class="header-right">
+            <div class="setup-area" id="setupContainer">
+                <div class="input-group">
+                    <label>Players</label>
+                    <select id="playerCount" class="setup-input">
+                        <option value="2">2</option>
+                        <option value="3">3</option>
+                        <option value="4">4</option>
+                        <option value="5">5</option>
+                    </select>
+                </div>
+                
+                <div class="input-group">
+                    <label>Seed</label>
+                    <input type="text" id="seedInput" class="setup-input" placeholder="e.g. Pizza" value="Game1">
+                </div>
+
+                <button id="nextBtn" class="action-btn" onclick="initializeGame()">Load & Start</button>
+            </div>
+            
+            <div id="gameControls" class="setup-area hidden">
+                 <button id="gameNextBtn" class="action-btn" onclick="nextStep()">Reveal</button>
+            </div>
+
+            <button class="theme-toggle" onclick="toggleTheme()" title="Toggle Dark Mode">
+                <span id="themeIcon">🌙</span>
+            </button>
+        </div>
+    </header>
+
+    <div class="main-container">
+        <div class="board-panel">
+            <div class="game-board" id="grid"></div>
+        </div>
+
+        <div class="score-panel" id="scorePanel">
+            <div class="score-header">
+                <span>Scorecard</span>
+                <span class="total-score">PTS: <span id="totalPoints">0</span></span>
+            </div>
+            <div id="score-feed">
+                <p style="color: var(--text-sub); font-style:italic; text-align:center; margin-top: 20px;">
+                    Ensure JSON files are present.<br>
+                    <strong>Note:</strong> Run via localhost.
+                </p>
+                <div id="loadingError" class="error-msg"></div>
+            </div>
+        </div>
+    </div>
+
+<script>
+    // --- DARK MODE LOGIC ---
+    function toggleTheme() {
+        const body = document.body;
+        const icon = document.getElementById('themeIcon');
+        body.classList.toggle('dark-mode');
+        
+        if(body.classList.contains('dark-mode')) {
+            icon.innerText = "☀️";
+            localStorage.setItem('dreamCrushTheme', 'dark');
+        } else {
+            icon.innerText = "🌙";
+            localStorage.setItem('dreamCrushTheme', 'light');
+        }
+    }
+
+    (function initTheme() {
+        const savedTheme = localStorage.getItem('dreamCrushTheme');
+        if(savedTheme === 'dark') {
+            document.body.classList.add('dark-mode');
+            document.getElementById('themeIcon').innerText = "☀️";
+        }
+    })();
+
+    // --- RNG SYSTEM ---
+    let randomFunc = Math.random;
+
+    function initSeededRandom(seedStr) {
+        let seed = 123456; 
+        if(seedStr) {
+            let h = 2166136261 >>> 0;
+            for(let i = 0; i < seedStr.length; i++) {
+                h = Math.imul(h ^ seedStr.charCodeAt(i), 16777619);
+            }
+            seed = h >>> 0;
+        }
+        randomFunc = function() {
+            let t = (seed += 0x6D2B79F5);
+            t = Math.imul(t ^ t >>> 15, t | 1);
+            t ^= t + Math.imul(t ^ t >>> 7, t | 61);
+            return ((t ^ t >>> 14) >>> 0) / 4294967296;
+        };
+    }
+
+    // --- CONFIG ---
+    const rows = 6;
+    const cols = 4;
+    const deckNames = ['A', 'B', 'C', 'D', 'E', 'F', 'G', 'H', 'I', 'J', 'K'];
+    let decks = {};
+    let currentStep = 0;
+    
+    let crushCards = { 
+        2: { text: "Unknown" }, 
+        3: { text: "Unknown" }, 
+        4: { text: "Unknown" } 
+    }; 
+
+    window.onload = function() { createGrid(); };
+
+    function createGrid() {
+        const grid = document.getElementById('grid');
+        grid.innerHTML = '';
+        for (let r = 1; r <= rows; r++) {
+            for (let c = 1; c <= cols; c++) {
+                const cell = document.createElement('div');
+                cell.className = 'card-slot';
+                cell.id = `cell-${r}-${c}`;
+                if (r === 1 && c === 1) cell.innerHTML = `<span style="color: var(--slot-border); font-weight:bold;">Spice</span>`;
+                grid.appendChild(cell);
+            }
+        }
+    }
+
+    // --- ASYNC LOADING ---
+    async function initializeGame() {
+        const btn = document.getElementById('nextBtn');
+        const errorDiv = document.getElementById('loadingError');
+        btn.disabled = true;
+        btn.innerText = "Loading...";
+        errorDiv.innerText = "";
+
+        const seedVal = document.getElementById('seedInput').value;
+        initSeededRandom(seedVal);
+
+        try {
+            await loadDecks();
+            
+            document.getElementById('setupContainer').classList.add('hidden');
+            document.getElementById('gameControls').classList.remove('hidden');
+            document.getElementById('gameControls').style.display = 'flex';
+            document.getElementById('score-feed').innerHTML = ''; 
+            
+            executeStep(1);
+
+        } catch (err) {
+            console.error(err);
+            errorDiv.innerHTML = `Error loading decks.<br>Are JSON files present?<br><small>${err.message}</small>`;
+            btn.disabled = false;
+            btn.innerText = "Try Again";
+        }
+    }
+
+    // --- FIXED LOAD DECKS FUNCTION ---
+    async function loadDecks() {
+        // 1. Fetch all raw content in parallel
+        // This ensures faster loading, but order of arrival is unpredictable
+        const fetchPromises = deckNames.map(async (name) => {
+            const response = await fetch(`deck_${name}.json`);
+            if (!response.ok) throw new Error(`Missing deck_${name}.json`);
+            return { name: name, data: await response.json() };
+        });
+
+        const results = await Promise.all(fetchPromises);
+
+        // 2. Map results into a temporary object
+        const rawDecks = {};
+        results.forEach(res => {
+            rawDecks[res.name] = res.data;
+        });
+
+        // 3. Shuffle in STRICT sequential order (A -> K)
+        // This guarantees the Random Number Generator is consumed in the exact same way
+        // regardless of which file loaded first from the disk.
+        deckNames.forEach(name => {
+            decks[name] = shuffleArray(rawDecks[name]);
+        });
+    }
+
+    function shuffleArray(array) {
+        let arr = [...array]; 
+        for (let i = arr.length - 1; i > 0; i--) {
+            const j = Math.floor(randomFunc() * (i + 1));
+            [arr[i], arr[j]] = [arr[j], arr[i]];
+        }
+        return arr;
+    }
+
+    // --- GAME LOOP ---
+    function nextStep() {
+        currentStep++;
+        executeStep(currentStep);
+    }
+
+    function executeStep(step) {
+        const btn = document.getElementById('gameNextBtn');
+        const status = document.getElementById('game-status');
+
+        switch (step) {
+            case 1:
+                currentStep = 1;
+                drawAndPlace('A', 1, 2, true);
+                drawAndPlace('A', 1, 3, true);
+                drawAndPlace('A', 1, 4, true);
+                status.innerText = "Step 1: The Crushes";
+                btn.innerText = "Reveal Milestone 1";
+                document.getElementById('score-feed').innerHTML = '<p style="text-align:center; color: var(--text-sub); margin-top:20px;">Crushes revealed. Waiting...</p>';
+                break;
+            case 2:
+                playRound('B', 'C', 2, "Milestone 1");
+                btn.innerText = "Reveal Milestone 2";
+                break;
+            case 3:
+                playRound('D', 'E', 3, "Milestone 2");
+                btn.innerText = "Reveal Milestone 3";
+                break;
+            case 4:
+                playRound('F', 'G', 4, "Milestone 3");
+                btn.innerText = "Reveal Milestone 4";
+                break;
+            case 5:
+                playRound('H', 'I', 5, "Milestone 4");
+                btn.innerText = "Reveal Milestone 5";
+                break;
+            case 6:
+                playRound('J', 'K', 6, "Milestone 5");
+                btn.innerText = "Game Over";
+                btn.disabled = true;
+                break;
+        }
+    }
+
+    function playRound(deck1, deck2, rowNum, title) {
+        drawAndPlace(deck1, rowNum, 1);
+        drawAndPlace(deck2, rowNum, 2);
+        drawAndPlace(deck2, rowNum, 3);
+        drawAndPlace(deck2, rowNum, 4);
+        
+        document.getElementById('game-status').innerText = title;
+        addScoreBlock(rowNum, title);
+    }
+
+    function drawAndPlace(deckName, row, col, isCrushRow = false) {
+        if (!decks[deckName] || decks[deckName].length === 0) return;
+        
+        const cardData = decks[deckName].pop(); 
+
+        let displayType = "";
+        let displayText = "";
+        let description = "";
+        let isDeckA = (deckName === 'A');
+
+        if (isDeckA) {
+            displayText = cardData.name || "Unknown Name";
+            description = cardData.description || "No description provided.";
+        } else {
+            displayType = cardData.type || "";
+            displayText = cardData.text || "";
+        }
+
+        if(isCrushRow) crushCards[col] = { text: displayText };
+
+        const cardDiv = document.createElement('div');
+        cardDiv.className = isDeckA ? 'card deck-a-card' : 'card';
+        
+        let innerHTML = `<div class="deck-label">Deck ${deckName}</div>`;
+        
+        if (isDeckA) {
+            innerHTML += `
+                <div class="card-text">${displayText}</div>
+                <div class="info-btn" onclick="toggleOverlay(this)">?</div>
+                <div class="desc-overlay" onclick="toggleOverlay(this)">${description}</div>
+            `;
+        } else {
+            innerHTML += `
+                <div class="card-type">${displayType}</div>
+                <div class="card-text">${displayText}</div>
+            `;
+        }
+        
+        cardDiv.innerHTML = innerHTML;
+
+        const slot = document.getElementById(`cell-${row}-${col}`);
+        slot.innerHTML = '';
+        slot.appendChild(cardDiv);
+    }
+    
+    window.toggleOverlay = function(el) {
+        let overlay;
+        if(el.classList.contains('info-btn')) {
+            overlay = el.parentElement.querySelector('.desc-overlay');
+        } else {
+            overlay = el;
+        }
+        
+        if(overlay.classList.contains('active')) {
+            overlay.classList.remove('active');
+        } else {
+            overlay.classList.add('active');
+        }
+        event.stopPropagation();
+    }
+
+    // --- SCORING UI ---
+
+    function addScoreBlock(roundIndex, title) {
+        const feed = document.getElementById('score-feed');
+        if(roundIndex === 2) feed.innerHTML = ''; 
+
+        const numPlayers = parseInt(document.getElementById('playerCount').value);
+        const opponents = numPlayers - 1;
+        const container = document.createElement('div');
+        container.className = 'round-card';
+        
+        const getShortText = (idx) => {
+            let t = crushCards[idx].text;
+            return t.length > 20 ? t.substring(0, 20) + '...' : t;
+        };
+
+        let opponentHtml = '';
+        for(let i=1; i<=opponents; i++) {
+            opponentHtml += `
+            <div class="opponent-row">
+                <span class="opp-name">P${i+1}</span>
+                <select class="setup-input" style="flex:1; font-size:0.8rem; width:100px;">
+                    <option value="" disabled selected>Guess...</option>
+                    <option value="2">${getShortText(2)}</option>
+                    <option value="3">${getShortText(3)}</option>
+                    <option value="4">${getShortText(4)}</option>
+                </select>
+                
+                <div class="result-toggle" onclick="toggleResult(this, 'act-${roundIndex}-${i}')">?</div>
+                
+                <select id="act-${roundIndex}-${i}" class="setup-input hidden" style="width:70px; font-size:0.8rem;">
+                    <option value="" disabled selected>Actual</option>
+                    <option value="2">${getShortText(2)}</option>
+                    <option value="3">${getShortText(3)}</option>
+                    <option value="4">${getShortText(4)}</option>
+                </select>
+            </div>`;
+        }
+
+        container.innerHTML = `
+            <div class="round-title">${title}</div>
+            <div class="choice-group">
+                <span class="choice-label" style="font-size:0.8rem; color: var(--text-sub);">My Choice:</span>
+                <div class="btn-group">
+                    <button class="choice-btn" title="${crushCards[2].text}" onclick="selectChoice(this)">${getShortText(2)}</button>
+                    <button class="choice-btn" title="${crushCards[3].text}" onclick="selectChoice(this)">${getShortText(3)}</button>
+                    <button class="choice-btn" title="${crushCards[4].text}" onclick="selectChoice(this)">${getShortText(4)}</button>
+                </div>
+            </div>
+            ${opponentHtml}
+        `;
+        
+        feed.appendChild(container);
+        const panel = document.getElementById('scorePanel');
+        setTimeout(() => panel.scrollTop = panel.scrollHeight, 100);
+    }
+
+    window.selectChoice = function(btn) {
+        Array.from(btn.parentElement.children).forEach(c => c.classList.remove('selected'));
+        btn.classList.add('selected');
+    };
+
+    window.toggleResult = function(div, correctionId) {
+        const correctSelect = document.getElementById(correctionId);
+        if (!div.classList.contains('correct') && !div.classList.contains('wrong')) {
+            div.classList.add('correct');
+            div.innerText = "✓";
+            correctSelect.classList.add('hidden');
+        } else if (div.classList.contains('correct')) {
+            div.classList.remove('correct');
+            div.classList.add('wrong');
+            div.innerText = "✗";
+            correctSelect.classList.remove('hidden');
+        } else {
+            div.classList.remove('wrong');
+            div.innerText = "?";
+            correctSelect.classList.add('hidden');
+        }
+        calculateTotal();
+    };
+
+    window.calculateTotal = function() {
+        let total = 0;
+        document.querySelectorAll('.result-toggle.correct').forEach(() => total++);
+        document.getElementById('totalPoints').innerText = total;
+    };
+
+</script>
+</body>
+</html>

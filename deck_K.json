@@ -1,0 +1,227 @@
+[
+  {
+    "text": "Has a secret notebook of questionable rap lyrics.",
+    "type": "Cringe",
+    "origin": "Authentic Style"
+  },
+  {
+    "text": "Is a flat-earther.",
+    "type": "Belief",
+    "origin": "Authentic Style"
+  },
+  {
+    "text": "Wants to name your first child 'Pepsi'.",
+    "type": "Future",
+    "origin": "Authentic Style"
+  },
+  {
+    "text": "Thinks restaurants just 'rip you off' and refuses to eat out.",
+    "type": "Social",
+    "origin": "Authentic Style"
+  },
+  {
+    "text": "Expects you to accompany them to classic car shows every weekend.",
+    "type": "Lifestyle",
+    "origin": "Authentic Style"
+  },
+  {
+    "text": "Still lives in the same room as their twin sibling.",
+    "type": "Living Situation",
+    "origin": "Generated"
+  },
+  {
+    "text": "Does not believe in tipping servers.",
+    "type": "Moral",
+    "origin": "Generated"
+  },
+  {
+    "text": "Is currently being sued by a petting zoo.",
+    "type": "Legal",
+    "origin": "Generated"
+  },
+  {
+    "text": "Only eats meat that they have hunted themselves.",
+    "type": "Dietary",
+    "origin": "Generated"
+  },
+  {
+    "text": "Refuses to use toothpaste because of 'mind control chemicals'.",
+    "type": "Hygiene/Conspiracy",
+    "origin": "Generated"
+  },
+  {
+    "text": "Has a tattoo of their ex's face on their chest.",
+    "type": "Baggage",
+    "origin": "Generated"
+  },
+  {
+    "text": "Is heavily involved in a Multi-Level Marketing scheme and tries to recruit you.",
+    "type": "Financial",
+    "origin": "Generated"
+  },
+  {
+    "text": "Refers to their mother as 'The Love of My Life'.",
+    "type": "Red Flag",
+    "origin": "Generated"
+  },
+  {
+    "text": "Banned for life from all Disney parks.",
+    "type": "Behavioral",
+    "origin": "Generated"
+  },
+  {
+    "text": "Sold their car to buy lottery tickets.",
+    "type": "Financial",
+    "origin": "Generated"
+  },
+  {
+    "text": "Thinks dogs are 'unclean' and hates them.",
+    "type": "Personality",
+    "origin": "Generated"
+  },
+  {
+    "text": "Demands you unfollow everyone of the opposite sex on Instagram.",
+    "type": "Jealousy",
+    "origin": "Generated"
+  },
+  {
+    "text": "Washes their sheets once every six months.",
+    "type": "Hygiene",
+    "origin": "Generated"
+  },
+  {
+    "text": "Believes they are a vampire (but is definitely human).",
+    "type": "Delusion",
+    "origin": "Generated"
+  },
+  {
+    "text": "Steals small items from your house every time they visit.",
+    "type": "Kleptomania",
+    "origin": "Generated"
+  },
+  {
+    "text": "Has a 'Live, Laugh, Love' mural painted on their living room wall.",
+    "type": "Taste",
+    "origin": "Generated"
+  },
+  {
+    "text": "Insists on sharing a toothbrush with you to 'build intimacy'.",
+    "type": "Hygiene",
+    "origin": "Generated"
+  },
+  {
+    "text": "Wants to live in a yurt with no electricity.",
+    "type": "Lifestyle",
+    "origin": "Generated"
+  },
+  {
+    "text": "Is technically still married to three other people.",
+    "type": "Legal",
+    "origin": "Generated"
+  },
+  {
+    "text": "Claps when you finish a meal.",
+    "type": "Cringe",
+    "origin": "Generated"
+  },
+  {
+    "text": "Their laugh sounds exactly like a dying hyena.",
+    "type": "Physical",
+    "origin": "Generated"
+  },
+  {
+    "text": "Requires you to sign a Non-Disclosure Agreement before dating.",
+    "type": "Control",
+    "origin": "Generated"
+  },
+  {
+    "text": "Eats mayonnaise straight from the jar with a spoon.",
+    "type": "Disgust",
+    "origin": "Generated"
+  },
+  {
+    "text": "Talks about their digestion in excruciating detail.",
+    "type": "Social",
+    "origin": "Generated"
+  },
+  {
+    "text": "Thinks *Die Hard* is a bad movie.",
+    "type": "Opinion",
+    "origin": "Generated"
+  },
+  {
+    "text": "Sold their soul to a Devil and payment is due next Tuesday.",
+    "type": "Doom",
+    "origin": "D&D"
+  },
+  {
+    "text": "Is secretly a Doppelganger who forgot their original face.",
+    "type": "Identity",
+    "origin": "D&D"
+  },
+  {
+    "text": "Their 'Ex' is an Ancient Red Dragon who is extremely jealous.",
+    "type": "Danger",
+    "origin": "D&D"
+  },
+  {
+    "text": "Turns into a Were-rat every full moon (and eats your cheese).",
+    "type": "Curse",
+    "origin": "D&D"
+  },
+  {
+    "text": "Is Chaotic Evil but 'trying to change'.",
+    "type": "Alignment",
+    "origin": "D&D"
+  },
+  {
+    "text": "Carries a cursed sword that screams when you try to sleep.",
+    "type": "Item",
+    "origin": "D&D"
+  },
+  {
+    "text": "Worships a God of Rot and refuses to bathe.",
+    "type": "Religion/Hygiene",
+    "origin": "D&D"
+  },
+  {
+    "text": "Looted the bodies of your previous party members.",
+    "type": "Moral",
+    "origin": "D&D"
+  },
+  {
+    "text": "Is technically a Lich using 'Disguise Self'.",
+    "type": "Undead",
+    "origin": "D&D"
+  },
+  {
+    "text": "Believes magic is a sin and hates your Spellcasting class.",
+    "type": "Incompatibility",
+    "origin": "D&D"
+  },
+  {
+    "text": "Has a bounty on their head in 12 different kingdoms.",
+    "type": "Legal",
+    "origin": "D&D"
+  },
+  {
+    "text": "Eats the last potion of healing when they have 1 HP missing.",
+    "type": "Selfish",
+    "origin": "D&D"
+  },
+  {
+    "text": "Insists on splitting the tavern bill by exact copper pieces.",
+    "type": "Cheap",
+    "origin": "D&D"
+  },
+  {
+    "text": "Is under a Geas spell that prevents them from ever saying 'I love you'.",
+    "type": "Magic",
+    "origin": "D&D"
+  },
+  {
+    "text": "Triggers every trap they see 'just to check'.",
+    "type": "Intelligence",
+    "origin": "D&D"
+  }
+]

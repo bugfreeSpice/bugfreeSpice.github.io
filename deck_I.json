@@ -1,0 +1,227 @@
+[
+  {
+    "text": "Refuses to eat foods that touch each other on the plate.",
+    "type": "Dietary",
+    "origin": "Authentic Style"
+  },
+  {
+    "text": "Claps when the airplane lands.",
+    "type": "Social",
+    "origin": "Authentic Style"
+  },
+  {
+    "text": "Always refers to their car as 'The Beast'.",
+    "type": "Verbal",
+    "origin": "Generated"
+  },
+  {
+    "text": "Sniffs their food loudly before taking the first bite.",
+    "type": "Mannerism",
+    "origin": "Generated"
+  },
+  {
+    "text": "Sleeps with their eyes slightly open.",
+    "type": "Physical",
+    "origin": "Generated"
+  },
+  {
+    "text": "Corrects people's grammar in the middle of arguments.",
+    "type": "Annoyance",
+    "origin": "Generated"
+  },
+  {
+    "text": "Eats pizza with a knife and fork.",
+    "type": "Dietary",
+    "origin": "Generated"
+  },
+  {
+    "text": "Talks to their mother on speakerphone in public restrooms.",
+    "type": "Social",
+    "origin": "Generated"
+  },
+  {
+    "text": "Has a distinct smell of mothballs and peppermint.",
+    "type": "Sensory",
+    "origin": "Generated"
+  },
+  {
+    "text": "Wears sunglasses indoors, even at night.",
+    "type": "Fashion",
+    "origin": "Generated"
+  },
+  {
+    "text": "Pronounces 'bagel' like 'bah-gull'.",
+    "type": "Verbal",
+    "origin": "Generated"
+  },
+  {
+    "text": "Refuses to turn right on red lights.",
+    "type": "Driving",
+    "origin": "Generated"
+  },
+  {
+    "text": "Carries a briefcase that is always empty.",
+    "type": "Behavioral",
+    "origin": "Generated"
+  },
+  {
+    "text": "Laughs uncontrollably at tragic news stories.",
+    "type": "Social",
+    "origin": "Generated"
+  },
+  {
+    "text": "Never uses a coaster.",
+    "type": "Domestic",
+    "origin": "Generated"
+  },
+  {
+    "text": "Believes birds are government drones.",
+    "type": "Belief",
+    "origin": "Generated"
+  },
+  {
+    "text": "Hums the 'Jeopardy!' theme song when thinking.",
+    "type": "Verbal",
+    "origin": "Generated"
+  },
+  {
+    "text": "Insists on high-fiving strangers.",
+    "type": "Social",
+    "origin": "Generated"
+  },
+  {
+    "text": "Only drinks water from a glass bottle.",
+    "type": "Preference",
+    "origin": "Generated"
+  },
+  {
+    "text": "Walks extremely fast, leaving you behind.",
+    "type": "Physical",
+    "origin": "Generated"
+  },
+  {
+    "text": "Quotes 'The Office' in every single conversation.",
+    "type": "Verbal",
+    "origin": "Generated"
+  },
+  {
+    "text": "Licks their fingers to turn pages on a Kindle.",
+    "type": "Tech",
+    "origin": "Generated"
+  },
+  {
+    "text": "Refuses to wear socks that match.",
+    "type": "Fashion",
+    "origin": "Generated"
+  },
+  {
+    "text": "Uses a lot of baby talk with their pets... and you.",
+    "type": "Romance",
+    "origin": "Generated"
+  },
+  {
+    "text": "Sneezes with the volume of a jet engine.",
+    "type": "Physical",
+    "origin": "Generated"
+  },
+  {
+    "text": "Asks the waiter for 'the usual' at restaurants they've never been to.",
+    "type": "Social",
+    "origin": "Generated"
+  },
+  {
+    "text": "Chews ice cubes constantly.",
+    "type": "Habit",
+    "origin": "Generated"
+  },
+  {
+    "text": "Aggressively backs into parking spaces.",
+    "type": "Driving",
+    "origin": "Generated"
+  },
+  {
+    "text": "Calls you 'Champ' regardless of your gender.",
+    "type": "Verbal",
+    "origin": "Generated"
+  },
+  {
+    "text": "Weeps openly during diaper commercials.",
+    "type": "Emotional",
+    "origin": "Generated"
+  },
+  {
+    "text": "Refuses to enter a building without being invited (is not a vampire).",
+    "type": "Behavioral",
+    "origin": "D&D"
+  },
+  {
+    "text": "Always speaks in Rhyming Couplets.",
+    "type": "Verbal",
+    "origin": "D&D"
+  },
+  {
+    "text": "Compulsively checks every chest for teeth before opening it.",
+    "type": "Paranoia",
+    "origin": "D&D"
+  },
+  {
+    "text": "Their shadow sometimes moves independently.",
+    "type": "Magical",
+    "origin": "D&D"
+  },
+  {
+    "text": "Insists on paying for everything with Electrum pieces.",
+    "type": "Financial",
+    "origin": "D&D"
+  },
+  {
+    "text": "Sharpens their dagger at the dinner table.",
+    "type": "Social",
+    "origin": "D&D"
+  },
+  {
+    "text": "Refers to themselves in the third person (e.g., 'Gromnash is hungry').",
+    "type": "Verbal",
+    "origin": "D&D"
+  },
+  {
+    "text": "Smells faintly of sulfur when they lie.",
+    "type": "Magical",
+    "origin": "D&D"
+  },
+  {
+    "text": "Is convinced they are the main character of a prophecy.",
+    "type": "Ego",
+    "origin": "D&D"
+  },
+  {
+    "text": "Hisses at holy water.",
+    "type": "Suspicious",
+    "origin": "D&D"
+  },
+  {
+    "text": "Carries a rock they claim is their familiar.",
+    "type": "Delusion",
+    "origin": "D&D"
+  },
+  {
+    "text": "Sleeps in full plate armor.",
+    "type": "Habit",
+    "origin": "D&D"
+  },
+  {
+    "text": "Casts 'Prestidigitation' to flavor every bite of food.",
+    "type": "Magical",
+    "origin": "D&D"
+  },
+  {
+    "text": "Has a phobia of Gelatinous Cubes and refuses to walk in square hallways.",
+    "type": "Fear",
+    "origin": "D&D"
+  },
+  {
+    "text": "Constantly rolls a d20 to make life decisions.",
+    "type": "Meta",
+    "origin": "D&D"
+  }
+]

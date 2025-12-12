@@ -1,0 +1,152 @@
+[
+  {
+    "text": "They ask for your number.",
+    "type": "Direct",
+    "origin": "Authentic"
+  },
+  {
+    "text": "They ask you to go for a coffee.",
+    "type": "Date",
+    "origin": "Authentic"
+  },
+  {
+    "text": "You must wait in a long line at Disney World next to one Crush.",
+    "type": "Forced Proximity",
+    "origin": "Authentic"
+  },
+  {
+    "text": "They ask you to roller skate to one song at the roller rink.",
+    "type": "Activity",
+    "origin": "Authentic"
+  },
+  {
+    "text": "You're stuck on an elevator with one crush.",
+    "type": "Situation",
+    "origin": "Authentic"
+  },
+  {
+    "text": "You are assigned the seat next to them on a 4-hour flight.",
+    "type": "Travel",
+    "origin": "Generated"
+  },
+  {
+    "text": "They ask to borrow your umbrella during a sudden downpour.",
+    "type": "Rescue",
+    "origin": "Generated"
+  },
+  {
+    "text": "You both reach for the same Uber at the exact same time.",
+    "type": "Conflict",
+    "origin": "Generated"
+  },
+  {
+    "text": "They are the only other person at the dog park.",
+    "type": "Pet",
+    "origin": "Generated"
+  },
+  {
+    "text": "They ask for your help reaching something on the top shelf.",
+    "type": "Interaction",
+    "origin": "Generated"
+  },
+  {
+    "text": "You are paired as partners for a high school science project reunion.",
+    "type": "Nostalgia",
+    "origin": "Generated"
+  },
+  {
+    "text": "They invite you to join their karaoke duet because their partner bailed.",
+    "type": "Bold",
+    "origin": "Generated"
+  },
+  {
+    "text": "You find their lost credit card and have to return it to them.",
+    "type": "Good Samaritan",
+    "origin": "Generated"
+  },
+  {
+    "text": "They ask you to watch their laptop while they use the restroom at a cafe.",
+    "type": "Trust",
+    "origin": "Generated"
+  },
+  {
+    "text": "You are the only two people dancing at a boring wedding.",
+    "type": "Vibe",
+    "origin": "Generated"
+  },
+  {
+    "text": "They ask you to take a photo of them and their friends.",
+    "type": "Favor",
+    "origin": "Generated"
+  },
+  {
+    "text": "You get locked out of your apartment and they let you wait in theirs.",
+    "type": "Neighbor",
+    "origin": "Generated"
+  },
+  {
+    "text": "They ask for your opinion on which shirt they should buy.",
+    "type": "Shopping",
+    "origin": "Generated"
+  },
+  {
+    "text": "You both show up to a costume party wearing the same outfit.",
+    "type": "Awkward",
+    "origin": "Generated"
+  },
+  {
+    "text": "They slide into your DMs with a meme.",
+    "type": "Digital",
+    "origin": "Generated"
+  },
+  {
+    "text": "You are both stuck in a 'Hold Person' spell cast by a novice wizard.",
+    "type": "Magical Mishap",
+    "origin": "D&D"
+  },
+  {
+    "text": "They ask you to help decipher a map they are holding upside down.",
+    "type": "Helpful",
+    "origin": "D&D"
+  },
+  {
+    "text": "You are forced to share a campfire because the inn is full.",
+    "type": "Proximity",
+    "origin": "D&D"
+  },
+  {
+    "text": "They ask if you want to arm-wrestle for the last turkey leg.",
+    "type": "Challenge",
+    "origin": "D&D"
+  },
+  {
+    "text": "You are both hired to guard the same caravan.",
+    "type": "Work",
+    "origin": "D&D"
+  },
+  {
+    "text": "They ask you to hold their sword while they tie their boot.",
+    "type": "Trust",
+    "origin": "D&D"
+  },
+  {
+    "text": "You realize you are both wearing an amulet from the same cult.",
+    "type": "Secret",
+    "origin": "D&D"
+  },
+  {
+    "text": "They challenge you to a drinking contest (dwarven ale only).",
+    "type": "Social",
+    "origin": "D&D"
+  },
+  {
+    "text": "You are both looking at the same 'Wanted' poster.",
+    "type": "Activity",
+    "origin": "D&D"
+  },
+  {
+    "text": "They ask you to get a cat out of a tree (the cat is a Druid).",
+    "type": "Quest",
+    "origin": "D&D"
+  }
+]

@@ -1,0 +1,152 @@
+[
+  {
+    "text": "You must open a joint checking account with one Crush.",
+    "type": "Financial",
+    "origin": "Authentic"
+  },
+  {
+    "text": "They ask to borrow your car to get groceries.",
+    "type": "Favor",
+    "origin": "Authentic"
+  },
+  {
+    "text": "You must run the merch table when one Crush's band plays.",
+    "type": "Supportive",
+    "origin": "Authentic"
+  },
+  {
+    "text": "You must co-sign a lease with one Crush.",
+    "type": "Commitment",
+    "origin": "Authentic"
+  },
+  {
+    "text": "They need you to help them assemble a complicated piece of IKEA furniture.",
+    "type": "Stress Test",
+    "origin": "Generated"
+  },
+  {
+    "text": "You have to spend Thanksgiving with their argumentative family.",
+    "type": "Family",
+    "origin": "Generated"
+  },
+  {
+    "text": "They ask you to wait at their apartment for the cable guy (noon to 4pm window).",
+    "type": "Chore",
+    "origin": "Generated"
+  },
+  {
+    "text": "You spend a Saturday helping them move a couch up three flights of stairs.",
+    "type": "Labor",
+    "origin": "Generated"
+  },
+  {
+    "text": "They get the stomach flu and you have to take care of them.",
+    "type": "Gross",
+    "origin": "Generated"
+  },
+  {
+    "text": "You go to the DMV together to renew their vehicle registration.",
+    "type": "Bureaucracy",
+    "origin": "Generated"
+  },
+  {
+    "text": "They want to share a Netflix profile (and will ruin your algorithm).",
+    "type": "Tech",
+    "origin": "Generated"
+  },
+  {
+    "text": "You have to attend their office holiday party where you know no one.",
+    "type": "Social Obligation",
+    "origin": "Generated"
+  },
+  {
+    "text": "They ask you to help them file their taxes.",
+    "type": "Financial",
+    "origin": "Generated"
+  },
+  {
+    "text": "You need to clean their bathroom before their parents visit.",
+    "type": "Cleaning",
+    "origin": "Generated"
+  },
+  {
+    "text": "They ask for a ride to the airport at 4:30 AM.",
+    "type": "Favor",
+    "origin": "Generated"
+  },
+  {
+    "text": "You spend Sunday meal-prepping chicken and rice for the week.",
+    "type": "Routine",
+    "origin": "Generated"
+  },
+  {
+    "text": "They ask you to look at a weird mole on their back.",
+    "type": "Intimate/Gross",
+    "origin": "Generated"
+  },
+  {
+    "text": "You have to babysit their sister's unruly toddler together.",
+    "type": "Responsibility",
+    "origin": "Generated"
+  },
+  {
+    "text": "They want to talk about your budget for the next six months.",
+    "type": "Serious Talk",
+    "origin": "Generated"
+  },
+  {
+    "text": "You spend the afternoon sorting their recycling.",
+    "type": "Chore",
+    "origin": "Generated"
+  },
+  {
+    "text": "They ask you to help polish the rust off their chainmail.",
+    "type": "Maintenance",
+    "origin": "D&D"
+  },
+  {
+    "text": "You have to help them count and organize 5,000 copper pieces.",
+    "type": "Accounting",
+    "origin": "D&D"
+  },
+  {
+    "text": "They ask you to muck out the stables while they talk to the quest giver.",
+    "type": "Chore",
+    "origin": "D&D"
+  },
+  {
+    "text": "You must listen to them practice the same lute song for four hours.",
+    "type": "Supportive",
+    "origin": "D&D"
+  },
+  {
+    "text": "They ask you to patch the holes in their travel cloak.",
+    "type": "Domestic",
+    "origin": "D&D"
+  },
+  {
+    "text": "You have to wait in line at the Adventurer's Guild to pay monthly dues.",
+    "type": "Bureaucracy",
+    "origin": "D&D"
+  },
+  {
+    "text": "They need help plucking chickens for the camp dinner.",
+    "type": "Cooking",
+    "origin": "D&D"
+  },
+  {
+    "text": "You have to meet their Clan Elders (who disapprove of your class).",
+    "type": "Family",
+    "origin": "D&D"
+  },
+  {
+    "text": "They ask you to carry their loot because they are encumbered.",
+    "type": "Labor",
+    "origin": "D&D"
+  },
+  {
+    "text": "You spend the evening pulling leeches off them after a swamp trek.",
+    "type": "Medical",
+    "origin": "D&D"
+  }
+]
